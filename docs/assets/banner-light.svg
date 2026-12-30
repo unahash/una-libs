@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="una-libs — Shared Rust Contracts, Stratum V2 Wire, Equihash, Stratum &amp; MTD">
+  <title>una-libs — Shared Rust Contracts, Stratum V2 Wire, Equihash, Stratum &amp; MTD</title>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#e8e1d2" stroke-width="1" opacity="0.75"/>
+    </pattern>
+    <radialGradient id="glow-brand" cx="88%" cy="14%" r="45%">
+      <stop offset="0%" stop-color="#be3f1c" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#be3f1c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-mint" cx="12%" cy="92%" r="42%">
+      <stop offset="0%" stop-color="#16795a" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#16795a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#be3f1c"/>
+      <stop offset="35%" stop-color="#a83415"/>
+      <stop offset="70%" stop-color="#16795a" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#16795a" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame-clip">
+      <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="16"/>
+    </clipPath>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#6b6257"/>
+    </marker>
+    <marker id="arr-brand" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#a83415"/>
+    </marker>
+    <marker id="arr-mint" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#16795a"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#5b468f"/>
+    </marker>
+    
+  </defs>
+  <g clip-path="url(#frame-clip)">
+    <rect width="1200" height="240" fill="#fbf8f1"/>
+    <rect width="1200" height="240" fill="url(#grid)"/>
+    <rect width="1200" height="240" fill="url(#glow-brand)"/>
+    <rect width="1200" height="240" fill="url(#glow-mint)"/>
+    <rect x="0" y="0" width="1200" height="3" fill="url(#top-accent)"/>
+    
+    <g transform="translate(48 52) scale(1.2308)">
+      <rect width="52" height="52" rx="9" fill="#be3f1c"/>
+      <g transform="translate(3.5 13)" fill="none" stroke="#fff5e9" stroke-width="7.2" stroke-linecap="butt">
+        <path d="M3 2v12c0 6 3.6 10 9.7 10s9.7-4 9.7-10V2"/>
+        <path d="M3 2v12c0 6 3.6 10 9.7 10s9.7-4 9.7-10V2" transform="rotate(180 22.4 13)"/>
+      </g>
+    </g>
+    <text x="132" y="72" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.6" fill="#a83415">unahash/una-libs</text>
+    <text x="130" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.4" fill="#1e1d1a">una-libs</text>
+    <text x="48" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#575046">Shared Rust Contracts, Stratum V2 Wire, Equihash, Stratum &amp; MTD</text>
+    <rect x="48" y="174" width="91" height="28" rx="14.0" fill="#e6f6f0" stroke="#a6dac7" stroke-width="1"/><circle cx="64.5" cy="188.0" r="3.2" fill="#16795a"/><text x="74" y="192.0" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" font-weight="600" fill="#146b50">MPL-2.0</text>
+    <rect x="149" y="174" width="170" height="28" rx="14.0" fill="#faebe3" stroke="#e4b4a3" stroke-width="1"/><circle cx="165.5" cy="188.0" r="3.2" fill="#a83415"/><text x="175" y="192.0" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" font-weight="600" fill="#a83415">5 Workspace Crates</text>
+    <rect x="329" y="174" width="120" height="28" rx="14.0" fill="#f3eee3" stroke="#d6cebe" stroke-width="1"/><circle cx="345.5" cy="188.0" r="3.2" fill="#80776a"/><text x="355" y="192.0" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" font-weight="600" fill="#575046">Rust 1.100+</text>
+    <rect x="459" y="174" width="120" height="28" rx="14.0" fill="#f1eef9" stroke="#cfc4eb" stroke-width="1"/><circle cx="475.5" cy="188.0" r="3.2" fill="#5b468f"/><text x="485" y="192.0" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" font-weight="600" fill="#513d82">Zero Unwrap</text>
+    
+    <g transform="translate(835 28)">
+      <rect width="320" height="184" rx="12" fill="#ffffff" stroke="#beb4a0" stroke-width="1.2"/>
+      <text x="16" y="25" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#80776a">WORKSPACE CRATES (MPL-2.0)</text>
+      <circle cx="298" cy="21" r="4" fill="#16795a"/>
+      <rect x="16" y="38" width="288" height="23" rx="5" fill="#faebe3" stroke="#e4b4a3" stroke-width="1"/><text x="26" y="53" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#a83415">una-libs</text><text x="294" y="53" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" fill="#80776a">Ed25519 + Contracts</text>
+      <rect x="16" y="66" width="288" height="23" rx="5" fill="#f1eef9" stroke="#cfc4eb" stroke-width="1"/><text x="26" y="81" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#513d82">una-sv2-wire</text><text x="294" y="81" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" fill="#80776a">SV2 ext 0x5343</text>
+      <rect x="16" y="94" width="288" height="23" rx="5" fill="#e6f6f0" stroke="#a6dac7" stroke-width="1"/><text x="26" y="109" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#146b50">una-equihash-verifier</text><text x="294" y="109" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" fill="#80776a">Equihash (200,9)</text>
+      <rect x="16" y="122" width="288" height="23" rx="5" fill="#f3eee3" stroke="#d6cebe" stroke-width="1"/><text x="26" y="137" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#575046">una-stratum-codec</text><text x="294" y="137" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" fill="#80776a">SV1 + ZEC 0x5a45</text>
+      <rect x="16" y="150" width="288" height="23" rx="5" fill="#f3eee3" stroke="#d6cebe" stroke-width="1"/><text x="26" y="165" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#575046">una-mtd</text><text x="294" y="165" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" fill="#80776a">Linux NAND MTD</text>
+    </g>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="16" fill="none" stroke="#d6cebe" stroke-width="1.5"/>
+</svg>

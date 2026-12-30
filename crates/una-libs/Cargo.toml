@@ -1,0 +1,24 @@
+[package]
+name = "una-libs"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Shared UNA OS overview, installation, boot, channel, and verification contracts"
+
+[lints]
+workspace = true
+
+[features]
+default = ["ed25519"]
+# Enable Ed25519 public key parsing and strict detached/envelope signature verification.
+ed25519 = ["dep:ed25519-dalek"]
+# Enforce the overview provider wire format on JSON consumers that read provider files.
+strict-overview = ["serde_json/raw_value"]
+
+[dependencies]
+ed25519-dalek = { version = "2", default-features = false, features = ["std"], optional = true }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision"] }
+sha2 = "0.10"

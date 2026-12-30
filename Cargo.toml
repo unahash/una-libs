@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/una-libs",
+    "crates/una-sv2-wire",
+    "crates/una-equihash-verifier",
+    "crates/una-stratum-codec",
+    "crates/una-mtd",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.100"
+license = "MPL-2.0"
+repository = "https://github.com/unahash/una-libs"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"

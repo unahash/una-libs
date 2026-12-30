@@ -1,0 +1,15 @@
+[package]
+name = "una-equihash-verifier"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Zcash Equihash (200, 9) proof and share hash validation"
+
+[lints]
+workspace = true
+
+[dependencies]
+equihash = { version = "0.3", default-features = false, features = ["std"] }
+sha2 = { version = "0.10", default-features = false }
